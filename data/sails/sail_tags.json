@@ -2950,6 +2950,16 @@
         "Notes": ""
     },
     {
+        "Hull": "156",
+        "Purchaser": "Alan Bates",
+        "Certificate No.": "2609220Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-10-30",
+        "Sail Type": "J",
+        "Fleet": "17",
+        "Notes": ""
+    },
+    {
         "Hull": "287",
         "Purchaser": "Wolfgang Bauchinger",
         "Certificate No.": "1102059N",
@@ -8320,6 +8330,26 @@
         "Notes": ""
     },
     {
+        "Hull": "649",
+        "Purchaser": "Robert Brann",
+        "Certificate No.": "2604093Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-08-13",
+        "Sail Type": "J",
+        "Fleet": "17",
+        "Notes": ""
+    },
+    {
+        "Hull": "649",
+        "Purchaser": "Robert Brann",
+        "Certificate No.": "2604116Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-07-21",
+        "Sail Type": "M",
+        "Fleet": "17",
+        "Notes": ""
+    },
+    {
         "Hull": "46",
         "Purchaser": "Doug Brant",
         "Certificate No.": "0512415U",
@@ -8676,26 +8706,6 @@
         "Sailmaker": "Quantum",
         "Delivery Date": "2022-09-26",
         "Sail Type": "J",
-        "Fleet": "3",
-        "Notes": ""
-    },
-    {
-        "Hull": "102",
-        "Purchaser": "Michael Brown",
-        "Certificate No.": "2411178Q",
-        "Sailmaker": "Quantum",
-        "Delivery Date": "2024-12-20",
-        "Sail Type": "J",
-        "Fleet": "3",
-        "Notes": ""
-    },
-    {
-        "Hull": "102",
-        "Purchaser": "Michael Brown",
-        "Certificate No.": "2508176Q",
-        "Sailmaker": "Quantum",
-        "Delivery Date": "2025-08-20",
-        "Sail Type": "M",
         "Fleet": "3",
         "Notes": ""
     },
@@ -17156,6 +17166,16 @@
         "Sailmaker": "Quantum",
         "Delivery Date": "2026-09-30",
         "Sail Type": "S89",
+        "Fleet": "1",
+        "Notes": ""
+    },
+    {
+        "Hull": "414",
+        "Purchaser": "Richard Deane",
+        "Certificate No.": "2608196Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-11-01",
+        "Sail Type": "M",
         "Fleet": "1",
         "Notes": ""
     },
@@ -33347,6 +33367,16 @@
         "Delivery Date": "2025-05-14",
         "Sail Type": "M",
         "Fleet": "2",
+        "Notes": ""
+    },
+    {
+        "Hull": "517",
+        "Purchaser": "Dotty Holoubek",
+        "Certificate No.": "2608207Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-10-31",
+        "Sail Type": "S89",
+        "Fleet": "3",
         "Notes": ""
     },
     {
@@ -56060,6 +56090,16 @@
         "Notes": ""
     },
     {
+        "Hull": "312",
+        "Purchaser": "Eric Patterson",
+        "Certificate No.": "2607151Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-09-30",
+        "Sail Type": "S89",
+        "Fleet": "1",
+        "Notes": "2026 NAC sold from T. Russell"
+    },
+    {
         "Hull": "347",
         "Purchaser": "Randy Paul",
         "Certificate No.": "0109611Q",
@@ -63432,16 +63472,6 @@
     {
         "Hull": "3",
         "Purchaser": "Tim Russell",
-        "Certificate No.": "2607151Q",
-        "Sailmaker": "Quantum",
-        "Delivery Date": "2026-09-30",
-        "Sail Type": "S89",
-        "Fleet": "1",
-        "Notes": ""
-    },
-    {
-        "Hull": "3",
-        "Purchaser": "Tim Russell",
         "Certificate No.": "2607159Q",
         "Sailmaker": "Quantum",
         "Delivery Date": "2026-08-26",
@@ -63455,26 +63485,6 @@
         "Certificate No.": "2607160Q",
         "Sailmaker": "Quantum",
         "Delivery Date": "2026-08-26",
-        "Sail Type": "J",
-        "Fleet": "1",
-        "Notes": ""
-    },
-    {
-        "Hull": "3",
-        "Purchaser": "Tim Russell",
-        "Certificate No.": "2608188Q",
-        "Sailmaker": "Quantum",
-        "Delivery Date": "2026-09-30",
-        "Sail Type": "M",
-        "Fleet": "1",
-        "Notes": ""
-    },
-    {
-        "Hull": "3",
-        "Purchaser": "Tim Russell",
-        "Certificate No.": "2608193Q",
-        "Sailmaker": "Quantum",
-        "Delivery Date": "2026-09-30",
         "Sail Type": "J",
         "Fleet": "1",
         "Notes": ""
@@ -73550,6 +73560,26 @@
         "Notes": "Sail purchased used from T. Russell, per D. Stryker e-mail 10/3/24"
     },
     {
+        "Hull": "67",
+        "Purchaser": "Doug Stryker",
+        "Certificate No.": "2411178Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2024-12-20",
+        "Sail Type": "J",
+        "Fleet": "3",
+        "Notes": "Sail transferred from M. Brown, per e-mail 11/4/26"
+    },
+    {
+        "Hull": "67",
+        "Purchaser": "Doug Stryker",
+        "Certificate No.": "2508176Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2025-08-20",
+        "Sail Type": "M",
+        "Fleet": "3",
+        "Notes": "Sail transferred from M. Brown, per e-mail 11/4/26"
+    },
+    {
         "Hull": "98",
         "Purchaser": "Doug Stryker",
         "Certificate No.": "1702059N",
@@ -74118,6 +74148,16 @@
         "Sail Type": "S89",
         "Fleet": "3",
         "Notes": ""
+    },
+    {
+        "Hull": "55",
+        "Purchaser": "Mark Sweeney",
+        "Certificate No.": "2608193Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-09-30",
+        "Sail Type": "J",
+        "Fleet": "3",
+        "Notes": "2026 NAC sold from T. Russell"
     },
     {
         "Hull": "410",
@@ -81380,6 +81420,26 @@
         "Notes": ""
     },
     {
+        "Hull": "491",
+        "Purchaser": "Michael Winfrey",
+        "Certificate No.": "2604114Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-07-15",
+        "Sail Type": "S89",
+        "Fleet": "17",
+        "Notes": ""
+    },
+    {
+        "Hull": "491",
+        "Purchaser": "Michael Winfrey",
+        "Certificate No.": "2604115Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-07-15",
+        "Sail Type": "M",
+        "Fleet": "17",
+        "Notes": ""
+    },
+    {
         "Hull": "335",
         "Purchaser": "Mark Witte",
         "Certificate No.": "1612320Q",
@@ -82228,6 +82288,16 @@
         "Sail Type": "J",
         "Fleet": "3",
         "Notes": ""
+    },
+    {
+        "Hull": "242",
+        "Purchaser": "Ray Wulff",
+        "Certificate No.": "2608188Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-09-30",
+        "Sail Type": "M",
+        "Fleet": "3",
+        "Notes": "2026 NAC sold from T. Russell"
     },
     {
         "Hull": "323",

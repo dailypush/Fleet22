@@ -2710,30 +2710,12 @@
     },
     {
         "Hull": "237",
-        "Owners/Helmsmen": "Glenn Darden",
-        "Status": "CO",
-        "Boat Name": "Hoss",
+        "Owners/Helmsmen": "Hank Lattimore",
+        "Status": "OW",
+        "Boat Name": "Pura Vida",
         "Location": "Texas",
         "Fleet": "17",
-        "Class Membership": "Member 2022"
-    },
-    {
-        "Hull": "237",
-        "Owners/Helmsmen": "Reese Hillard",
-        "Status": "CO",
-        "Boat Name": "Hoss",
-        "Location": "Texas",
-        "Fleet": "17",
-        "Class Membership": "Member 2021"
-    },
-    {
-        "Hull": "237",
-        "Owners/Helmsmen": "Philip Williamson",
-        "Status": "CO",
-        "Boat Name": "Hoss",
-        "Location": "Texas",
-        "Fleet": "17",
-        "Class Membership": "Member 2013"
+        "Class Membership": "Member 2027"
     },
     {
         "Hull": "238",
@@ -4385,11 +4367,20 @@
     {
         "Hull": "378",
         "Owners/Helmsmen": "Chris Chandler",
+        "Status": "CO",
+        "Boat Name": "Rocky",
+        "Location": "Texas",
+        "Fleet": "17",
+        "Class Membership": "Member 2027"
+    },
+    {
+        "Hull": "378",
+        "Owners/Helmsmen": "Douglas McKeige",
         "Status": "OW",
         "Boat Name": "Rocky",
         "Location": "Texas",
         "Fleet": "17",
-        "Class Membership": "Member 2026"
+        "Class Membership": "Member 2027"
     },
     {
         "Hull": "379",

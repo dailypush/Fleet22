@@ -801,12 +801,6 @@
                 "type": "M"
             },
             {
-                "certificate": "2607151Q",
-                "sailmaker": "Quantum",
-                "delivery_date": "2026-09-30",
-                "type": "S89"
-            },
-            {
                 "certificate": "2607159Q",
                 "sailmaker": "Quantum",
                 "delivery_date": "2026-08-26",
@@ -816,18 +810,6 @@
                 "certificate": "2607160Q",
                 "sailmaker": "Quantum",
                 "delivery_date": "2026-08-26",
-                "type": "J"
-            },
-            {
-                "certificate": "2608188Q",
-                "sailmaker": "Quantum",
-                "delivery_date": "2026-09-30",
-                "type": "M"
-            },
-            {
-                "certificate": "2608193Q",
-                "sailmaker": "Quantum",
-                "delivery_date": "2026-09-30",
                 "type": "J"
             },
             {
@@ -5280,6 +5262,12 @@
                 "sailmaker": "Quantum",
                 "delivery_date": "2025-11-19",
                 "type": "S89"
+            },
+            {
+                "certificate": "2608193Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-09-30",
+                "type": "J"
             }
         ]
     },
@@ -6411,6 +6399,18 @@
                 "sailmaker": "Quantum",
                 "delivery_date": "2024-09-10",
                 "type": "J"
+            },
+            {
+                "certificate": "2411178Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2024-12-20",
+                "type": "J"
+            },
+            {
+                "certificate": "2508176Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2025-08-20",
+                "type": "M"
             },
             {
                 "certificate": "1906138D",
@@ -9495,18 +9495,6 @@
                 "sailmaker": "Quantum",
                 "delivery_date": "2022-09-26",
                 "type": "J"
-            },
-            {
-                "certificate": "2411178Q",
-                "sailmaker": "Quantum",
-                "delivery_date": "2024-12-20",
-                "type": "J"
-            },
-            {
-                "certificate": "2508176Q",
-                "sailmaker": "Quantum",
-                "delivery_date": "2025-08-20",
-                "type": "M"
             },
             {
                 "certificate": "0104437N",
@@ -14402,6 +14390,12 @@
                 "sailmaker": "Quantum",
                 "delivery_date": "2026-02-15",
                 "type": "S89"
+            },
+            {
+                "certificate": "2609220Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-10-30",
+                "type": "J"
             },
             {
                 "certificate": "0202129U",
@@ -20784,10 +20778,10 @@
     },
     {
         "hull_number": "237",
-        "owner": "Glenn Darden",
-        "boat_name": "Hoss",
+        "owner": "Hank Lattimore",
+        "boat_name": "Pura Vida",
         "fleet": "17",
-        "class_membership": "Member 2022",
+        "class_membership": "Member 2027",
         "sail_tags": [
             {
                 "certificate": "0105483N",
@@ -21469,6 +21463,12 @@
                 "sailmaker": "Quantum",
                 "delivery_date": "2026-04-27",
                 "type": "J"
+            },
+            {
+                "certificate": "2608188Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-09-30",
+                "type": "M"
             }
         ]
     },
@@ -27693,6 +27693,12 @@
                 "sailmaker": "Quantum",
                 "delivery_date": "2025-02-05",
                 "type": "J"
+            },
+            {
+                "certificate": "2607151Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-09-30",
+                "type": "S89"
             }
         ]
     },
@@ -33705,10 +33711,10 @@
     },
     {
         "hull_number": "378",
-        "owner": "Chris Chandler",
+        "owner": "Douglas McKeige",
         "boat_name": "Rocky",
         "fleet": "17",
-        "class_membership": "Member 2026",
+        "class_membership": "Member 2027",
         "sail_tags": [
             {
                 "certificate": "1907143K",
@@ -37426,6 +37432,12 @@
                 "sailmaker": "Quantum",
                 "delivery_date": "2026-09-30",
                 "type": "S89"
+            },
+            {
+                "certificate": "2608196Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-11-01",
+                "type": "M"
             },
             {
                 "certificate": "0109615Q",
@@ -44193,6 +44205,18 @@
                 "sailmaker": "Quantum",
                 "delivery_date": "2025-08-13",
                 "type": "S89"
+            },
+            {
+                "certificate": "2604114Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-07-15",
+                "type": "S89"
+            },
+            {
+                "certificate": "2604115Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-07-15",
+                "type": "M"
             }
         ]
     },
@@ -46935,6 +46959,12 @@
                 "sailmaker": "Quantum",
                 "delivery_date": "2026-05-22",
                 "type": "J"
+            },
+            {
+                "certificate": "2608207Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-10-31",
+                "type": "S89"
             },
             {
                 "certificate": "0104418N",
@@ -54536,6 +54566,18 @@
                 "sailmaker": "North",
                 "delivery_date": "0000-00-00",
                 "type": "J"
+            },
+            {
+                "certificate": "2604093Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-08-13",
+                "type": "J"
+            },
+            {
+                "certificate": "2604116Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-07-21",
+                "type": "M"
             },
             {
                 "certificate": "0903066U",

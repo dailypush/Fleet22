@@ -1,13 +1,13 @@
 {
-    "checked_at": "2026-11-02T00:19:23.135209+00:00",
+    "checked_at": "2026-11-09T00:18:12.650718+00:00",
     "files": {
         "members/j105_members_status.json": {
-            "records": 836,
-            "sha256": "641e6f1a167980d9550841e0ae6bd0102184ea4011bd5c90b7769d89f8febb74"
+            "records": 835,
+            "sha256": "e1981dbe7999a07f7d889e287d96bf6e2925ef0038e8367ed930bb7bc93f8583"
         },
         "sails/sail_tags.json": {
-            "records": 8337,
-            "sha256": "001825fb412d88c777cfb02b7552f7e6e146c29722a6fb69a4153aa0baf7cc83"
+            "records": 8344,
+            "sha256": "892b8b2942b0699d801a858f71ccddcc3819f62c1838b7f214ca199823a777e8"
         },
         "boats/boats_fleet22.json": {
             "records": 22,
@@ -15,11 +15,11 @@
         },
         "combined/combined_fleet_data.json": {
             "records": 662,
-            "sha256": "0bfb638e252d7ca2321b01beee59cdae7a3403861f0cf5ccbbd32a49764bc868"
+            "sha256": "2ac93bffa83ce36342c4d86959b5ec0e7bfe265b73a0b8c7ac09f926bd6cc311"
         },
         "combined/fleet_statistics.json": {
             "records": 7,
-            "sha256": "0bc40e6390a4c29d4bea90bc2cf14f8fc9dc32306045390bd51b26df0f901920"
+            "sha256": "7b63b8197307fd2ddbd8ff7479ac3063ce80ab7e38d58866f24c3c525043ea55"
         }
     }
 }
