@@ -48470,6 +48470,16 @@
         "Notes": ""
     },
     {
+        "Hull": "330",
+        "Purchaser": "Dennis McLoud",
+        "Certificate No.": "2604078N",
+        "Sailmaker": "North",
+        "Delivery Date": "2026-11-11",
+        "Sail Type": "J",
+        "Fleet": "3",
+        "Notes": ""
+    },
+    {
         "Hull": "159",
         "Purchaser": "Art McMillan",
         "Certificate No.": "0104233D",
@@ -64396,6 +64406,26 @@
         "Sailmaker": "Quantum",
         "Delivery Date": "2025-09-01",
         "Sail Type": "M",
+        "Fleet": "1",
+        "Notes": ""
+    },
+    {
+        "Hull": "275",
+        "Purchaser": "Walter Sanford",
+        "Certificate No.": "2608205Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-11-11",
+        "Sail Type": "M",
+        "Fleet": "1",
+        "Notes": ""
+    },
+    {
+        "Hull": "275",
+        "Purchaser": "Walter Sanford",
+        "Certificate No.": "2609222Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-11-11",
+        "Sail Type": "J",
         "Fleet": "1",
         "Notes": ""
     },

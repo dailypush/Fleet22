@@ -24173,6 +24173,18 @@
                 "type": "M"
             },
             {
+                "certificate": "2608205Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-11-11",
+                "type": "M"
+            },
+            {
+                "certificate": "2609222Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-11-11",
+                "type": "J"
+            },
+            {
                 "certificate": "0203174N",
                 "sailmaker": "North",
                 "delivery_date": "2002-04-01",
@@ -25222,7 +25234,7 @@
         "owner": "Dimitry Braznichenko",
         "boat_name": "Sivka",
         "fleet": "5",
-        "class_membership": "Member 2026",
+        "class_membership": "Member 2027",
         "sail_tags": [
             {
                 "certificate": "2310133E",
@@ -29562,6 +29574,12 @@
                 "certificate": "2209378U",
                 "sailmaker": "Ullman",
                 "delivery_date": "2022-12-10",
+                "type": "J"
+            },
+            {
+                "certificate": "2604078N",
+                "sailmaker": "North",
+                "delivery_date": "2026-11-11",
                 "type": "J"
             }
         ]
@@ -38316,7 +38334,7 @@
         "owner": "Peter Chinetti",
         "boat_name": "Knot Known",
         "fleet": "5",
-        "class_membership": "Member 2026",
+        "class_membership": "Member 2027",
         "sail_tags": [
             {
                 "certificate": "1603098Q",
