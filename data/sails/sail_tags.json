@@ -15750,6 +15750,26 @@
         "Notes": ""
     },
     {
+        "Hull": "656",
+        "Purchaser": "Sara Creenan",
+        "Certificate No.": "2604086N",
+        "Sailmaker": "North",
+        "Delivery Date": "2026-11-16",
+        "Sail Type": "J",
+        "Fleet": "22",
+        "Notes": ""
+    },
+    {
+        "Hull": "656",
+        "Purchaser": "Sara Creenan",
+        "Certificate No.": "2605133N",
+        "Sailmaker": "North",
+        "Delivery Date": "2026-11-16",
+        "Sail Type": "M",
+        "Fleet": "22",
+        "Notes": ""
+    },
+    {
         "Hull": "228",
         "Purchaser": "Mason Crisman",
         "Certificate No.": "0101037N",
@@ -17656,6 +17676,16 @@
         "Sailmaker": "North",
         "Delivery Date": "2026-06-11",
         "Sail Type": "J",
+        "Fleet": "8",
+        "Notes": ""
+    },
+    {
+        "Hull": "515",
+        "Purchaser": "John Demourkas",
+        "Certificate No.": "2608200Q",
+        "Sailmaker": "Quantum",
+        "Delivery Date": "2026-11-20",
+        "Sail Type": "S89",
         "Fleet": "8",
         "Notes": ""
     },

@@ -9764,7 +9764,7 @@
         "owner": "Michael Collins",
         "boat_name": "Vytis",
         "fleet": "5",
-        "class_membership": "Member 2026",
+        "class_membership": "Member 2027",
         "sail_tags": [
             {
                 "certificate": "2201106N",
@@ -25824,7 +25824,7 @@
         "owner": "Josh Lutton",
         "boat_name": "Kinship",
         "fleet": "5",
-        "class_membership": "Member 2026",
+        "class_membership": "Member 2027",
         "sail_tags": [
             {
                 "certificate": "2001112D",
@@ -34517,7 +34517,7 @@
         "owner": "Gerhard Zinserling",
         "boat_name": "Y-not",
         "fleet": "5",
-        "class_membership": "Member 2026",
+        "class_membership": "Member 2027",
         "sail_tags": [
             {
                 "certificate": "0804142U",
@@ -46769,6 +46769,12 @@
                 "type": "J"
             },
             {
+                "certificate": "2608200Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-11-20",
+                "type": "S89"
+            },
+            {
                 "certificate": "0201015N",
                 "sailmaker": "North",
                 "delivery_date": "2002-01-21",
@@ -54824,6 +54830,18 @@
                 "sailmaker": "North",
                 "delivery_date": "2024-08-27",
                 "type": "J"
+            },
+            {
+                "certificate": "2604086N",
+                "sailmaker": "North",
+                "delivery_date": "2026-11-16",
+                "type": "J"
+            },
+            {
+                "certificate": "2605133N",
+                "sailmaker": "North",
+                "delivery_date": "2026-11-16",
+                "type": "M"
             },
             {
                 "certificate": "0604155N",
