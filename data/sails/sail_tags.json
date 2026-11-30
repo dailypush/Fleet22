@@ -21972,16 +21972,6 @@
     {
         "Hull": "136",
         "Purchaser": "Ian Farquharson",
-        "Certificate No.": "1102038O",
-        "Sailmaker": "Evolution Sails Toronto",
-        "Delivery Date": "2011-05-18",
-        "Sail Type": "J",
-        "Fleet": "3",
-        "Notes": ""
-    },
-    {
-        "Hull": "136",
-        "Purchaser": "Ian Farquharson",
         "Certificate No.": "1209230N",
         "Sailmaker": "North",
         "Delivery Date": "2012-09-18",
@@ -73508,6 +73498,16 @@
         "Sail Type": "S89",
         "Fleet": "3",
         "Notes": "Sail purchased used from Angelo Guarino per DS e-mail 11/3/21; Sail purchased used from Adam Rosen per AG e-mail 4/12/13"
+    },
+    {
+        "Hull": "67",
+        "Purchaser": "Doug Stryker",
+        "Certificate No.": "1102038O",
+        "Sailmaker": "Evolution Sails Toronto",
+        "Delivery Date": "2011-05-18",
+        "Sail Type": "J",
+        "Fleet": "3",
+        "Notes": "Sail purchased used from hull #136 in 2026"
     },
     {
         "Hull": "67",

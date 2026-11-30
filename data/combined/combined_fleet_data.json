@@ -6335,6 +6335,12 @@
                 "type": "S89"
             },
             {
+                "certificate": "1102038O",
+                "sailmaker": "Evolution Sails Toronto",
+                "delivery_date": "2011-05-18",
+                "type": "J"
+            },
+            {
                 "certificate": "1409243N",
                 "sailmaker": "North",
                 "delivery_date": "2015-01-28",
@@ -12636,12 +12642,6 @@
                 "sailmaker": "North",
                 "delivery_date": "2011-01-07",
                 "type": "M"
-            },
-            {
-                "certificate": "1102038O",
-                "sailmaker": "Evolution Sails Toronto",
-                "delivery_date": "2011-05-18",
-                "type": "J"
             },
             {
                 "certificate": "1209230N",
