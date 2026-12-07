@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from utils.logger import setup_logger
 from utils.data_loader import load_json, save_json
 from utils.http_client import fetch_text
-from utils.validation import validate_update
+from utils.validation import SCHEMAS, validate_update
 from utils.path_utils import SAILS_FILE
 
 # Setup logging
@@ -52,51 +52,50 @@ def fetch_url(url: str, headers: Dict[str, str]) -> str:
         logger.error(f'Request failed: {e}')
         raise
 
+def table_rows(table: Any) -> List[Any]:
+    """Return only rows belonging to this table, not nested layout tables."""
+    return [row for row in table.find_all('tr') if row.find_parent('table') is table]
+
+
+def row_headers(row: Any) -> List[str]:
+    return [clean_text(cell.get_text()) for cell in row.find_all(['th', 'td'], recursive=False)]
+
+
+def is_sail_header(row: Any) -> bool:
+    headers = row_headers(row)
+    expected = SCHEMAS['sails'][1]
+    return len(headers) == len(expected) and set(headers) == expected
+
+
 def parse_html(html: str) -> Optional[Any]:
-    """
-    Parse HTML content to find the data table.
-    
-    Args:
-        html: Raw HTML string
-        
-    Returns:
-        BeautifulSoup Tag object for the table, or None if not found
-    """
+    """Locate the registration table by its schema, not its position in the page."""
     soup = BeautifulSoup(html, 'html.parser')
-    pollText_element = soup.find(class_='pollText')
-    if pollText_element:
-        return pollText_element.find_next('table')
+    for table in soup.find_all('table'):
+        if any(is_sail_header(row) for row in table_rows(table)):
+            return table
     return None
 
+
 def extract_table_data(table: Any) -> List[Dict[str, str]]:
-    """
-    Extract data from the HTML table.
-    
-    Args:
-        table: BeautifulSoup Tag object for the table
-        
-    Returns:
-        List of dictionaries containing row data
-    """
-    headers_row = table.find('tr')
-    headers = [th.get_text(strip=True) for th in headers_row.find_all('th')]
-    if not headers:  # Fallback if headers are in 'td' tags
-        headers = [clean_text(td.get_text()) for td in headers_row.find_all('td')]
+    """Extract rows following the registration header, keeping column order."""
+    rows = table_rows(table)
+    for index, row in enumerate(rows):
+        if is_sail_header(row):
+            headers = row_headers(row)
+            break
+    else:
+        return []
 
     data_list = []
-    rows = table.find_all('tr')[1:]
-    
-    for row in tqdm(rows, desc="Processing Rows"):
-        cols = row.find_all('td')
+    for row in tqdm(rows[index + 1:], desc="Processing Rows"):
+        if is_sail_header(row):
+            continue
+        cols = row.find_all('td', recursive=False)
         if not cols:
             continue
-            
-        num_cols_to_process = min(len(cols), len(headers))
-        row_data = {
-            headers[i] if i < len(headers) else f"Unknown_{i}": clean_text(cols[i].text) 
-            for i in range(num_cols_to_process)
-        }
-        data_list.append(row_data)
+        if len(cols) != len(headers):
+            raise ValueError("Unexpected sail registration row width; keeping the previous snapshot")
+        data_list.append(dict(zip(headers, (clean_text(col.get_text()) for col in cols))))
     return data_list
 
 def main():

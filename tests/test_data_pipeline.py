@@ -160,6 +160,34 @@ class DataTests(unittest.TestCase):
                 self.assertEqual(error.exception.code, 1)
                 save.assert_not_called()
 
+    def test_sail_parser_ignores_layout_tables_and_uses_registration_headers(self):
+        headers = ''.join(f'<td><a>{key}</a></td>' for key in SAIL)
+        values = ''.join(f'<td>{value}</td>' for value in SAIL.values())
+        html = (
+            '<div class="pollText">Sail Tag Registration List</div>'
+            '<table><tr><td>Fleet selector</td></tr></table>'
+            '<table><tr><td><table id="registry"><tbody>'
+            f'<tr>{headers}</tr><tr>{values}</tr>'
+            '</tbody></table></td></tr></table>'
+        )
+        table = sails.parse_html(html)
+        self.assertIsNotNone(table)
+        self.assertEqual(table.get('id'), 'registry')
+        self.assertEqual(sails.extract_table_data(table), [SAIL])
+
+    def test_sail_parser_supports_th_headers_and_rejects_empty_data(self):
+        headers = ''.join(f'<th>{key}</th>' for key in reversed(SAIL))
+        values = ''.join(f'<td>{SAIL[key]}</td>' for key in reversed(SAIL))
+        html = f'<table><tr>{headers}</tr><tr>{values}</tr></table>'
+        self.assertEqual(sails.extract_table_data(sails.parse_html(html)), [SAIL])
+        empty = f'<table><tr>{headers}</tr></table>'
+        self.assertEqual(sails.extract_table_data(sails.parse_html(empty)), [])
+        with patch.object(sails, 'fetch_url', return_value=empty), \
+             patch.object(sails, 'save_json') as save:
+            with self.assertRaises(SystemExit):
+                sails.main()
+            save.assert_not_called()
+
     def test_tracker_roundtrip_preserves_dues_and_uses_current_schema(self):
         with tempfile.TemporaryDirectory() as temporary:
             path = Path(temporary) / f'payment_tracker_{YEAR}.csv'
