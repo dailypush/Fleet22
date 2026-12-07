@@ -15,6 +15,7 @@ from utils.data_loader import load_json, save_json
 from utils.http_client import fetch_text
 from utils.validation import SCHEMAS, validate_update
 from utils.path_utils import SAILS_FILE
+from scripts.scrapers.sail_registry_payload import extract_embedded_registry
 
 # Setup logging
 logger = setup_logger(__name__)
@@ -191,9 +192,12 @@ def log_table_diagnostics(html: str, source: str) -> None:
 def parse_and_validate(html: str, previous: Any, source: str) -> List[Dict[str, str]]:
     table = parse_html(html)
     if table is None:
-        log_table_diagnostics(html, source)
-        raise ValueError("Sail registration table not found")
-    data = extract_table_data(table)
+        data = extract_embedded_registry(html, previous)
+        if not data:
+            log_table_diagnostics(html, source)
+            raise ValueError("Sail registration table or verified embedded registry not found")
+    else:
+        data = extract_table_data(table)
     validate_update(data, previous, 'sails')
     # A rendered registry can report its exact total; do not accept a filtered or partial DOM.
     import re

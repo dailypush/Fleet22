@@ -227,6 +227,37 @@ class DataTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             sails.parse_and_validate(html, [SAIL], 'test')
 
+    def test_sail_registry_reads_embedded_compact_json(self):
+        historical = [dict(SAIL, Hull=str(i + 100), Purchaser=f'Owner {i}',
+                           Fleet=str(i % 5), Sailmaker=['North', 'Quantum'][i % 2],
+                           Notes=f'Note {i}' if i % 3 else '',
+                           **{'Certificate No.': f'CERT{i:05}', 'Delivery Date': f'2024-01-{i % 28 + 1:02}',
+                              'Sail Type': ['M', 'J', 'S89'][i % 3]})
+                      for i in range(40)]
+        fields = ['Hull', 'Purchaser', 'Certificate No.', 'Sailmaker',
+                  'Delivery Date', 'Sail Type', 'Fleet', 'Notes']
+        compact = [[row[field] for field in fields] + [False] for row in reversed(historical)]
+        compact[0][0] = int(compact[0][0])
+        html = '<script>const registry = ' + json.dumps(compact) + ';</script>'
+        result = sails.parse_and_validate(html, historical, 'test')
+        self.assertEqual(result, list(reversed(historical)))
+
+    def test_sail_registry_rejects_unknown_or_ambiguous_embedded_schema(self):
+        historical = [dict(SAIL, Hull=str(i + 100), Purchaser=f'Owner {i}',
+                           Fleet=str(i % 5), Sailmaker=['North', 'Quantum'][i % 2],
+                           Notes=f'Note {i}' if i % 3 else '',
+                           **{'Certificate No.': f'CERT{i:05}', 'Delivery Date': f'2024-01-{i % 28 + 1:02}',
+                              'Sail Type': ['M', 'J', 'S89'][i % 3]})
+                      for i in range(40)]
+        compact = [list(row.values()) + [row['Notes']] for row in historical]
+        html = '<script>const registry = ' + json.dumps(compact) + ';</script>'
+        with self.assertRaises(ValueError):
+            sails.parse_and_validate(html, historical, 'test')
+
+    def test_sail_registry_reads_named_embedded_json(self):
+        html = '<script type="application/json">' + json.dumps([SAIL]) + '</script>'
+        self.assertEqual(sails.parse_and_validate(html, [SAIL], 'test'), [SAIL])
+
     def test_tracker_roundtrip_preserves_dues_and_uses_current_schema(self):
         with tempfile.TemporaryDirectory() as temporary:
             path = Path(temporary) / f'payment_tracker_{YEAR}.csv'
