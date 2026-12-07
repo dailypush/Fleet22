@@ -205,6 +205,28 @@ class DataTests(unittest.TestCase):
             browser.assert_called_once_with(sails.URL)
             self.assertEqual(json.loads(path.read_text()), [SAIL])
 
+    def test_sail_scraper_uses_legacy_all_fleets_view_before_browser(self):
+        headers = ''.join(f'<th>{key}</th>' for key in SAIL)
+        values = ''.join(f'<td>{value}</td>' for value in SAIL.values())
+        legacy = f'<table><tr>{headers}</tr><tr>{values}</tr></table>'
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / 'sails.json'
+            path.write_text(json.dumps([SAIL]))
+            with patch.object(sails, 'SAILS_FILE', path), \
+                 patch.object(sails, 'fetch_url', side_effect=['<html></html>', legacy]) as fetch, \
+                 patch.object(sails, 'fetch_rendered_html') as browser:
+                sails.main()
+            self.assertEqual(fetch.call_args_list[1].args[0], sails.LEGACY_URL)
+            browser.assert_not_called()
+            self.assertEqual(json.loads(path.read_text()), [SAIL])
+
+    def test_sail_registry_rejects_incomplete_reported_total(self):
+        headers = ''.join(f'<th>{key}</th>' for key in SAIL)
+        values = ''.join(f'<td>{value}</td>' for value in SAIL.values())
+        html = f'<p>Showing 1 of 2 sail tags</p><table><tr>{headers}</tr><tr>{values}</tr></table>'
+        with self.assertRaises(ValueError):
+            sails.parse_and_validate(html, [SAIL], 'test')
+
     def test_tracker_roundtrip_preserves_dues_and_uses_current_schema(self):
         with tempfile.TemporaryDirectory() as temporary:
             path = Path(temporary) / f'payment_tracker_{YEAR}.csv'
