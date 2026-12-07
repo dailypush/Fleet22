@@ -53,6 +53,8 @@ jobs:
           cache: pip
           cache-dependency-path: scripts/requirements-scraping.lock
       - run: pip install -r scripts/requirements-scraping.lock
+      - name: Install Chromium for JavaScript-rendered registry
+        run: python -m playwright install --with-deps chromium
       - name: Refresh, validate, and generate data
         run: python -m scripts.update_all_data
       - name: Commit validated snapshots

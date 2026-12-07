@@ -154,6 +154,7 @@ class DataTests(unittest.TestCase):
                                          (sails, 'fetch_url', '<div class="pollText"></div><table><tr><th>Hull</th></tr></table>')):
             with self.subTest(module=module.__name__, html=html), \
                  patch.object(module, fetch_name, return_value=html), \
+                 patch.object(sails, 'fetch_rendered_html', return_value=html), \
                  patch.object(module, 'save_json') as save:
                 with self.assertRaises(SystemExit) as error:
                     module.main()
@@ -183,10 +184,26 @@ class DataTests(unittest.TestCase):
         empty = f'<table><tr>{headers}</tr></table>'
         self.assertEqual(sails.extract_table_data(sails.parse_html(empty)), [])
         with patch.object(sails, 'fetch_url', return_value=empty), \
+             patch.object(sails, 'fetch_rendered_html', return_value=empty), \
              patch.object(sails, 'save_json') as save:
             with self.assertRaises(SystemExit):
                 sails.main()
             save.assert_not_called()
+
+    def test_sail_scraper_falls_back_to_rendered_registry(self):
+        headers = ''.join(f'<th>{key}<input></th>' for key in SAIL)
+        filters = ''.join('<td><select><option>All</option></select></td>' for _ in SAIL)
+        values = ''.join(f'<td>{value}</td>' for value in SAIL.values())
+        rendered = f'<table><tr>{headers}</tr><tr>{filters}</tr><tr>{values}</tr></table>'
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / 'sails.json'
+            path.write_text(json.dumps([SAIL]))
+            with patch.object(sails, 'SAILS_FILE', path), \
+                 patch.object(sails, 'fetch_url', return_value='<noscript>This list needs JavaScript to display.</noscript>'), \
+                 patch.object(sails, 'fetch_rendered_html', return_value=rendered) as browser:
+                sails.main()
+            browser.assert_called_once_with(sails.URL)
+            self.assertEqual(json.loads(path.read_text()), [SAIL])
 
     def test_tracker_roundtrip_preserves_dues_and_uses_current_schema(self):
         with tempfile.TemporaryDirectory() as temporary:

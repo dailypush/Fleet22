@@ -5,3 +5,6 @@ tqdm>=4.66.0
 
 # SoupSieve 3 requires Python 3.11.5; retain Python 3.10 compatibility.
 soupsieve<3
+
+# The sail registry is rendered in JavaScript; install Chromium with python -m playwright install chromium.
+playwright>=1.65.3,<2
