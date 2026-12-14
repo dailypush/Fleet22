@@ -1287,15 +1287,6 @@
         "Class Membership": "Member 2026"
     },
     {
-        "Hull": "115",
-        "Owners/Helmsmen": "Steven Neidhardt",
-        "Status": "AM",
-        "Boat Name": "Puff",
-        "Location": "Washington",
-        "Fleet": "20",
-        "Class Membership": "Associate 2026"
-    },
-    {
         "Hull": "116",
         "Owners/Helmsmen": "Bruce J. Stone",
         "Status": "OW",
@@ -3727,12 +3718,12 @@
     },
     {
         "Hull": "318",
-        "Owners/Helmsmen": "Hank Sesselberg",
+        "Owners/Helmsmen": "Fred Darlington",
         "Status": "OW",
         "Boat Name": "Ubuntu",
-        "Location": "Maine",
+        "Location": "Rhode Island",
         "Fleet": "2",
-        "Class Membership": "Member 2024"
+        "Class Membership": "Member 2025"
     },
     {
         "Hull": "319",

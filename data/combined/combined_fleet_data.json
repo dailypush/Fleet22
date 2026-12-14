@@ -3050,6 +3050,12 @@
                 "sailmaker": "Doyle",
                 "delivery_date": "2022-06-24",
                 "type": "J"
+            },
+            {
+                "certificate": "2612299D",
+                "sailmaker": "Doyle",
+                "delivery_date": "2026-12-08",
+                "type": "M"
             }
         ]
     },
@@ -15924,6 +15930,12 @@
                 "sailmaker": "Doyle",
                 "delivery_date": "2024-09-26",
                 "type": "J"
+            },
+            {
+                "certificate": "2512279D",
+                "sailmaker": "Doyle",
+                "delivery_date": "2026-10-21",
+                "type": "J"
             }
         ]
     },
@@ -27043,6 +27055,18 @@
                 "sailmaker": "Doyle",
                 "delivery_date": "2025-12-22",
                 "type": "S89"
+            },
+            {
+                "certificate": "2612292D",
+                "sailmaker": "Doyle",
+                "delivery_date": "2026-12-08",
+                "type": "M"
+            },
+            {
+                "certificate": "2612293D",
+                "sailmaker": "Doyle",
+                "delivery_date": "2026-12-08",
+                "type": "J"
             }
         ]
     },
@@ -28054,10 +28078,10 @@
     },
     {
         "hull_number": "318",
-        "owner": "Hank Sesselberg",
+        "owner": "Fred Darlington",
         "boat_name": "Ubuntu",
         "fleet": "2",
-        "class_membership": "Member 2024",
+        "class_membership": "Member 2025",
         "sail_tags": [
             {
                 "certificate": "0301052N",
@@ -28112,6 +28136,18 @@
                 "sailmaker": "North",
                 "delivery_date": "2024-03-19",
                 "type": "J"
+            },
+            {
+                "certificate": "2612296D",
+                "sailmaker": "Doyle",
+                "delivery_date": "2026-12-08",
+                "type": "J"
+            },
+            {
+                "certificate": "2612297D",
+                "sailmaker": "Doyle",
+                "delivery_date": "2026-12-08",
+                "type": "M"
             }
         ]
     },
@@ -32152,6 +32188,18 @@
                 "sailmaker": "North",
                 "delivery_date": "2025-12-31",
                 "type": "S89"
+            },
+            {
+                "certificate": "2612300D",
+                "sailmaker": "Doyle",
+                "delivery_date": "2026-12-08",
+                "type": "J"
+            },
+            {
+                "certificate": "2612301D",
+                "sailmaker": "Doyle",
+                "delivery_date": "2026-12-08",
+                "type": "M"
             }
         ]
     },
@@ -34617,7 +34665,14 @@
         "boat_name": "CRUSH!",
         "fleet": "11",
         "class_membership": "Member 2026",
-        "sail_tags": []
+        "sail_tags": [
+            {
+                "certificate": "2609230Q",
+                "sailmaker": "Quantum",
+                "delivery_date": "2026-12-09",
+                "type": "J"
+            }
+        ]
     },
     {
         "hull_number": "388",
@@ -41141,6 +41196,18 @@
                 "sailmaker": "Doyle",
                 "delivery_date": "2023-03-03",
                 "type": "M"
+            },
+            {
+                "certificate": "2612294D",
+                "sailmaker": "Doyle",
+                "delivery_date": "2026-12-08",
+                "type": "J"
+            },
+            {
+                "certificate": "2612295D",
+                "sailmaker": "Doyle",
+                "delivery_date": "2026-12-08",
+                "type": "M"
             }
         ]
     },
@@ -47400,7 +47467,14 @@
         "boat_name": "Days of Miracle and Wonder",
         "fleet": "6",
         "class_membership": "Member 2025",
-        "sail_tags": []
+        "sail_tags": [
+            {
+                "certificate": "2612302D",
+                "sailmaker": "Doyle",
+                "delivery_date": "2026-12-08",
+                "type": "M"
+            }
+        ]
     },
     {
         "hull_number": "523",
@@ -49906,6 +49980,12 @@
                 "sailmaker": "North",
                 "delivery_date": "2026-08-03",
                 "type": "J"
+            },
+            {
+                "certificate": "2511258N",
+                "sailmaker": "North",
+                "delivery_date": "2026-12-08",
+                "type": "J"
             }
         ]
     },
@@ -52239,6 +52319,12 @@
                 "sailmaker": "Doyle",
                 "delivery_date": "2025-05-29",
                 "type": "M"
+            },
+            {
+                "certificate": "2512277D",
+                "sailmaker": "Doyle",
+                "delivery_date": "2026-07-28",
+                "type": "J"
             }
         ]
     },
