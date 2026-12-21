@@ -1446,7 +1446,7 @@
         "Boat Name": "Nyctosaur",
         "Location": "Illinois",
         "Fleet": "5",
-        "Class Membership": "Member 2026"
+        "Class Membership": "Member 2027"
     },
     {
         "Hull": "130",
@@ -2269,30 +2269,21 @@
     },
     {
         "Hull": "202",
-        "Owners/Helmsmen": "John Bremer",
+        "Owners/Helmsmen": "Linda Hanks",
         "Status": "CO",
-        "Boat Name": "Dog House",
-        "Location": "Maryland",
-        "Fleet": "3",
-        "Class Membership": "Member 2026"
+        "Boat Name": "Jack",
+        "Location": "Illinois",
+        "Fleet": "5",
+        "Class Membership": "Member 2027"
     },
     {
         "Hull": "202",
-        "Owners/Helmsmen": "Arthur Libby",
+        "Owners/Helmsmen": "Rick Kaiser",
         "Status": "OW",
-        "Boat Name": "Dog House",
-        "Location": "Maryland",
-        "Fleet": "3",
-        "Class Membership": "Member 2026"
-    },
-    {
-        "Hull": "202",
-        "Owners/Helmsmen": "Tom Carter",
-        "Status": "CO",
-        "Boat Name": "Dog House",
-        "Location": "Maryland",
-        "Fleet": "3",
-        "Class Membership": "Member 2026"
+        "Boat Name": "Jack",
+        "Location": "Illinois",
+        "Fleet": "5",
+        "Class Membership": "Member 2027"
     },
     {
         "Hull": "203",
@@ -2481,7 +2472,7 @@
         "Boat Name": "Jalopy",
         "Location": "California",
         "Fleet": "8",
-        "Class Membership": "Member 2026"
+        "Class Membership": "Member 2027"
     },
     {
         "Hull": "218",
@@ -4398,7 +4389,7 @@
         "Boat Name": "Peregrine",
         "Location": "Illinois",
         "Fleet": "5",
-        "Class Membership": "Member 2026"
+        "Class Membership": "Member 2027"
     },
     {
         "Hull": "381",
@@ -4677,7 +4668,7 @@
         "Boat Name": "Boss Lady",
         "Location": "California",
         "Fleet": "8",
-        "Class Membership": "Member 2026"
+        "Class Membership": "Member 2027"
     },
     {
         "Hull": "401",
@@ -4686,7 +4677,7 @@
         "Boat Name": "Boss Lady",
         "Location": "California",
         "Fleet": "8",
-        "Class Membership": "Member 2026"
+        "Class Membership": "Member 2027"
     },
     {
         "Hull": "401",
@@ -4695,7 +4686,7 @@
         "Boat Name": "Boss Lady",
         "Location": "California",
         "Fleet": "8",
-        "Class Membership": "Associate 2026"
+        "Class Membership": "Associate 2027"
     },
     {
         "Hull": "402",
@@ -5613,7 +5604,7 @@
         "Boat Name": "It Wasn't Me",
         "Location": "Illinois",
         "Fleet": "5",
-        "Class Membership": "Member 2026"
+        "Class Membership": "Member 2027"
     },
     {
         "Hull": "480",
